@@ -28,7 +28,7 @@ The `.skill` ecosystem is scattered across personal repos, trending threads, and
 
 ## Skill Directory
 
-> 75 Skills · 10 Categories · Last synced 2026-11-29
+> 75 Skills · 10 Categories · Last synced 2026-11-30
 
 ### Workplace
 
