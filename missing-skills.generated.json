@@ -1,9 +1,9 @@
 {
-  "scannedAt": "2026-11-23",
+  "scannedAt": "2026-11-30",
   "source": "https://raw.githubusercontent.com/xixu-me/awesome-persona-distill-skills/main/README.md",
-  "totalInSource": 72,
+  "totalInSource": 75,
   "totalInDatabase": 75,
-  "missingCount": 20,
+  "missingCount": 25,
   "missing": [
     {
       "github": "https://github.com/renoise-ai/renoise-plugins-official",
@@ -41,6 +41,11 @@
       "ownerRepo": "Tomsawyerhu/Persona-Skill"
     },
     {
+      "github": "https://github.com/swaylq/sijiao-skill",
+      "repoName": "sijiao-skill",
+      "ownerRepo": "swaylq/sijiao-skill"
+    },
+    {
       "github": "https://github.com/c0ffee-milk/skill-fidelity-bench",
       "repoName": "skill-fidelity-bench",
       "ownerRepo": "c0ffee-milk/skill-fidelity-bench"
@@ -49,6 +54,11 @@
       "github": "https://github.com/linzzzzzz/zhuzi-skill",
       "repoName": "zhuzi-skill",
       "ownerRepo": "linzzzzzz/zhuzi-skill"
+    },
+    {
+      "github": "https://github.com/MengxinCHEN-91/boss-skills",
+      "repoName": "boss-skills",
+      "ownerRepo": "MengxinCHEN-91/boss-skills"
     },
     {
       "github": "https://github.com/Schlaflied/hr-skill",
@@ -61,6 +71,11 @@
       "ownerRepo": "realteamprinz/brother-skill"
     },
     {
+      "github": "https://github.com/Edwardvi/4alaodeng",
+      "repoName": "4alaodeng",
+      "ownerRepo": "Edwardvi/4alaodeng"
+    },
+    {
       "github": "https://github.com/TerryTian-tech/AIWeiZhou-skill",
       "repoName": "AIWeiZhou-skill",
       "ownerRepo": "TerryTian-tech/AIWeiZhou-skill"
@@ -69,6 +84,11 @@
       "github": "https://github.com/fisher-yu-like/chenze-skill",
       "repoName": "chenze-skill",
       "ownerRepo": "fisher-yu-like/chenze-skill"
+    },
+    {
+      "github": "https://github.com/lucasbabur/jp-essay",
+      "repoName": "jp-essay",
+      "ownerRepo": "lucasbabur/jp-essay"
     },
     {
       "github": "https://github.com/fisher-yu-like/justin-bieber-skill",
@@ -89,6 +109,11 @@
       "github": "https://github.com/youaifuou/luxun-skill",
       "repoName": "luxun-skill",
       "ownerRepo": "youaifuou/luxun-skill"
+    },
+    {
+      "github": "https://github.com/atdy/maoxuan-product-agent",
+      "repoName": "maoxuan-product-agent",
+      "ownerRepo": "atdy/maoxuan-product-agent"
     },
     {
       "github": "https://github.com/fisher-yu-like/wang-er-skill",
