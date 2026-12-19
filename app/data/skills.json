@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-18",
+  "lastSyncedAt": "2026-12-19",
   "categories": [
     {
       "key": "workplace",
@@ -84,7 +84,7 @@
       "category": "workplace",
       "author": "titanwings",
       "github": "https://github.com/titanwings/colleague-skill",
-      "stars": 27234,
+      "stars": 27240,
       "tags": [
         "workplace",
         "distillation",
@@ -108,7 +108,7 @@
       "category": "media",
       "author": "alchaincyf",
       "github": "https://github.com/alchaincyf/x-mentor-skill",
-      "stars": 1377,
+      "stars": 1380,
       "tags": [
         "twitter",
         "content",
@@ -139,7 +139,7 @@
       ],
       "addedAt": "2026-03-01",
       "updatedAt": "2026-03-01",
-      "stars": 94,
+      "stars": 95,
       "readmeLocales": [
         "en",
         "zh"
@@ -156,7 +156,7 @@
       "category": "tool",
       "author": "alchaincyf",
       "github": "https://github.com/alchaincyf/nuwa-skill",
-      "stars": 40715,
+      "stars": 40757,
       "tags": [
         "distillation",
         "universal",
@@ -184,7 +184,7 @@
       "category": "relationship",
       "author": "therealXiaomanChu",
       "github": "https://github.com/therealXiaomanChu/ex-skill",
-      "stars": 6723,
+      "stars": 6725,
       "tags": [
         "persona",
         "relationship"
@@ -207,7 +207,7 @@
       "category": "persona",
       "author": "notdog1998",
       "github": "https://github.com/notdog1998/yourself-skill",
-      "stars": 3584,
+      "stars": 3587,
       "tags": [
         "persona",
         "self",
@@ -256,7 +256,7 @@
       "category": "celebrity",
       "author": "alchaincyf",
       "github": "https://github.com/alchaincyf/steve-jobs-skill",
-      "stars": 1000,
+      "stars": 1001,
       "tags": [
         "celebrity",
         "product",
@@ -280,7 +280,7 @@
       "category": "celebrity",
       "author": "alchaincyf",
       "github": "https://github.com/alchaincyf/elon-musk-skill",
-      "stars": 604,
+      "stars": 608,
       "tags": [
         "celebrity",
         "tech",
@@ -327,7 +327,7 @@
       "category": "education",
       "author": "alchaincyf",
       "github": "https://github.com/alchaincyf/feynman-skill",
-      "stars": 334,
+      "stars": 336,
       "tags": [
         "education",
         "teaching",
@@ -396,7 +396,7 @@
       "category": "education",
       "author": "alchaincyf",
       "github": "https://github.com/alchaincyf/zhangxuefeng-skill",
-      "stars": 10910,
+      "stars": 10916,
       "tags": [
         "education",
         "practical",
@@ -558,7 +558,7 @@
       "category": "mystical",
       "author": "jinchenma94",
       "github": "https://github.com/jinchenma94/bazi-skill",
-      "stars": 4459,
+      "stars": 4466,
       "tags": [
         "mystical",
         "fortune",
@@ -582,7 +582,7 @@
       "category": "mystical",
       "author": "Ming-H",
       "github": "https://github.com/Ming-H/yinyuan-skills",
-      "stars": 689,
+      "stars": 690,
       "tags": [
         "mystical",
         "love",
@@ -612,7 +612,7 @@
       ],
       "addedAt": "2026-03-22",
       "updatedAt": "2026-03-22",
-      "stars": 2354,
+      "stars": 2358,
       "readmeLocales": [
         "zh"
       ]
@@ -628,7 +628,7 @@
       "category": "mystical",
       "author": "xr843",
       "github": "https://github.com/xr843/Master-skill",
-      "stars": 631,
+      "stars": 632,
       "tags": [
         "mystical",
         "buddhism",
@@ -822,7 +822,7 @@
       "category": "relationship",
       "author": "ceetity",
       "github": "https://github.com/ceetity/her-skill",
-      "stars": 98,
+      "stars": 97,
       "tags": [
         "relationship",
         "persona",
@@ -1007,7 +1007,7 @@
       "category": "tool",
       "author": "HughYau",
       "github": "https://github.com/HughYau/qiushi-skill",
-      "stars": 3998,
+      "stars": 3999,
       "tags": [
         "tool",
         "methodology",
@@ -1218,7 +1218,7 @@
       ],
       "addedAt": "2026-04-09",
       "updatedAt": "2026-04-09",
-      "stars": 37,
+      "stars": 38,
       "readmeLocales": [
         "en",
         "zh"
@@ -1473,7 +1473,7 @@
       ],
       "addedAt": "2026-04-07",
       "updatedAt": "2026-04-07",
-      "stars": 3036,
+      "stars": 3035,
       "readmeLocales": [
         "en",
         "zh"
@@ -1769,7 +1769,7 @@
       "readmeLocales": [
         "zh"
       ],
-      "stars": 2495
+      "stars": 2496
     },
     {
       "id": "roast-cold-email",
