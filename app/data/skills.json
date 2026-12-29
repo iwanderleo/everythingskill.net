@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-28",
+  "lastSyncedAt": "2026-12-29",
   "categories": [
     {
       "key": "workplace",
@@ -84,7 +84,7 @@
       "category": "workplace",
       "author": "titanwings",
       "github": "https://github.com/titanwings/colleague-skill",
-      "stars": 27506,
+      "stars": 27522,
       "tags": [
         "workplace",
         "distillation",
@@ -156,7 +156,7 @@
       "category": "tool",
       "author": "alchaincyf",
       "github": "https://github.com/alchaincyf/nuwa-skill",
-      "stars": 41458,
+      "stars": 41542,
       "tags": [
         "distillation",
         "universal",
@@ -184,7 +184,7 @@
       "category": "relationship",
       "author": "therealXiaomanChu",
       "github": "https://github.com/therealXiaomanChu/ex-skill",
-      "stars": 6737,
+      "stars": 6741,
       "tags": [
         "persona",
         "relationship"
@@ -207,7 +207,7 @@
       "category": "persona",
       "author": "notdog1998",
       "github": "https://github.com/notdog1998/yourself-skill",
-      "stars": 3595,
+      "stars": 3597,
       "tags": [
         "persona",
         "self",
@@ -396,7 +396,7 @@
       "category": "education",
       "author": "alchaincyf",
       "github": "https://github.com/alchaincyf/zhangxuefeng-skill",
-      "stars": 10956,
+      "stars": 10965,
       "tags": [
         "education",
         "practical",
@@ -558,7 +558,7 @@
       "category": "mystical",
       "author": "jinchenma94",
       "github": "https://github.com/jinchenma94/bazi-skill",
-      "stars": 4542,
+      "stars": 4547,
       "tags": [
         "mystical",
         "fortune",
@@ -612,7 +612,7 @@
       ],
       "addedAt": "2026-03-22",
       "updatedAt": "2026-03-22",
-      "stars": 2420,
+      "stars": 2422,
       "readmeLocales": [
         "zh"
       ]
@@ -628,7 +628,7 @@
       "category": "mystical",
       "author": "xr843",
       "github": "https://github.com/xr843/Master-skill",
-      "stars": 633,
+      "stars": 635,
       "tags": [
         "mystical",
         "buddhism",
@@ -770,7 +770,7 @@
       "category": "relationship",
       "author": "NatalieCao323",
       "github": "https://github.com/NatalieCao323/partner-skill",
-      "stars": 64,
+      "stars": 65,
       "tags": [
         "relationship",
         "companion",
@@ -1007,7 +1007,7 @@
       "category": "tool",
       "author": "HughYau",
       "github": "https://github.com/HughYau/qiushi-skill",
-      "stars": 4021,
+      "stars": 4020,
       "tags": [
         "tool",
         "methodology",
@@ -1086,7 +1086,7 @@
       "addedAt": "2026-04-08",
       "updatedAt": "2026-04-08",
       "featured": true,
-      "stars": 1334,
+      "stars": 1336,
       "readmeLocales": [
         "zh"
       ]
@@ -1345,7 +1345,7 @@
       ],
       "addedAt": "2026-04-08",
       "updatedAt": "2026-04-08",
-      "stars": 361,
+      "stars": 362,
       "readmeLocales": [
         "en",
         "zh"
@@ -1473,7 +1473,7 @@
       ],
       "addedAt": "2026-04-07",
       "updatedAt": "2026-04-07",
-      "stars": 3046,
+      "stars": 3047,
       "readmeLocales": [
         "en",
         "zh"
@@ -1769,7 +1769,7 @@
       "readmeLocales": [
         "zh"
       ],
-      "stars": 2497
+      "stars": 2498
     },
     {
       "id": "roast-cold-email",
